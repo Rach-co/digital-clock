@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    body {
+        background: #953569;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .clock {
+        font-size: clamp(2rem, 10vw, 5rem); /* responsive text */
+        text-align: center;
+        color: #ffffff;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .clock span {
+        padding: 15px 20px;
+        background: #ad5d82;
+        border-radius: 8px;
+    }
+
+    /* Mobile adjustments */
+    @media (max-width: 600px) {
+        .clock span {
+            padding: 10px 14px;
+        }
+    }
+</style>
+<body>
+    <div class="clock"></div>
+    
+</body>
+<script src="./script.js"></script>
+</html>
